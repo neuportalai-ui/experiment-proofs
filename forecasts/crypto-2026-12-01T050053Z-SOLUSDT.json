@@ -1,0 +1,125 @@
+{
+  "disclaimer": "Educational content — not financial advice.",
+  "generated_at_utc": "2026-12-01T05:00:27+00:00",
+  "horizons": {
+    "24h": {
+      "central": 73.1938,
+      "conditional": true,
+      "core50": [
+        71.638,
+        74.541
+      ],
+      "entry_zone": [
+        73.44,
+        74.54
+      ],
+      "horizon_days": 1,
+      "invalidation": 74.78,
+      "lean": -0.32,
+      "likely30": [
+        72.4302,
+        73.9338
+      ],
+      "n_windows_matched": 438,
+      "n_windows_total": 2303,
+      "resolves_at_utc": "2026-12-02T05:00:59+00:00",
+      "stance": "SHORT",
+      "targets": [
+        71.64,
+        70.34
+      ],
+      "wide80": [
+        70.3416,
+        76.3524
+      ]
+    },
+    "30d": {
+      "central": 69.2776,
+      "conditional": true,
+      "core50": [
+        55.8238,
+        81.3369
+      ],
+      "entry_zone": [
+        73.44,
+        74.78
+      ],
+      "horizon_days": 30,
+      "invalidation": 84.23,
+      "lean": -0.52,
+      "likely30": [
+        60.652,
+        75.3118
+      ],
+      "n_windows_matched": 423,
+      "n_windows_total": 2274,
+      "resolves_at_utc": "2026-12-31T05:00:59+00:00",
+      "stance": "SHORT",
+      "targets": [
+        55.82,
+        47.48
+      ],
+      "wide80": [
+        47.4832,
+        101.71
+      ]
+    },
+    "7d": {
+      "central": 71.613,
+      "conditional": true,
+      "core50": [
+        67.0883,
+        76.9321
+      ],
+      "entry_zone": [
+        73.44,
+        74.78
+      ],
+      "horizon_days": 7,
+      "invalidation": 79.05,
+      "lean": -0.42,
+      "likely30": [
+        69.0856,
+        74.7135
+      ],
+      "n_windows_matched": 435,
+      "n_windows_total": 2297,
+      "resolves_at_utc": "2026-12-08T05:00:59+00:00",
+      "stance": "SHORT",
+      "targets": [
+        64.87,
+        63.25
+      ],
+      "wide80": [
+        63.253,
+        82.6853
+      ]
+    }
+  },
+  "indicators_at_lock": {
+    "adx": 40.3497,
+    "atr": 4.1531,
+    "bb_lower": 66.4049,
+    "bb_upper": 78.5201,
+    "ma20": 74.7815,
+    "ma200": 92.8143,
+    "ma50": 84.234,
+    "macd_hist": 1.2295,
+    "minus_di": 25.6952,
+    "obv_slope_10d": 14590863.336,
+    "pct_b": 0.5807,
+    "plus_di": 16.6573,
+    "rsi": 40.6185,
+    "sigma_daily": 0.0332,
+    "stoch_rsi": 100.0,
+    "trend": "strong",
+    "vwap20": 72.3273
+  },
+  "issuer": "NeuPortal (neuportal.ai)",
+  "kind": "crypto-price-forecast",
+  "method": "empirical h-day return quantiles (core 50% / wide 80%), ADX-gated momentum tilt capped at 0.35 of core half-width",
+  "reference": "Binance spot, daily close series (public API)",
+  "scoring": "Outcome compared to core50 / wide80 containment and absolute error of the median, published in public including misses.",
+  "spot_at_lock": 73.44,
+  "symbol": "SOLUSDT"
+}
