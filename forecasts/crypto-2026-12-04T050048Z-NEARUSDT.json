@@ -1,0 +1,122 @@
+{
+  "disclaimer": "Educational content — not financial advice.",
+  "generated_at_utc": "2026-12-04T05:00:27+00:00",
+  "horizons": {
+    "24h": {
+      "central": 3.33,
+      "conditional": true,
+      "core50": [
+        3.236,
+        3.4235
+      ],
+      "entry_zone": [
+        3.24,
+        3.32
+      ],
+      "horizon_days": 1,
+      "invalidation": 3.23,
+      "lean": 0.47,
+      "likely30": [
+        3.2782,
+        3.3853
+      ],
+      "n_windows_matched": 1024,
+      "n_windows_total": 2242,
+      "resolves_at_utc": "2026-12-05T05:01:03+00:00",
+      "stance": "LONG",
+      "targets": [
+        3.52,
+        3.54
+      ],
+      "wide80": [
+        3.1587,
+        3.5445
+      ]
+    },
+    "30d": {
+      "central": 3.348,
+      "conditional": true,
+      "core50": [
+        2.807,
+        4.2082
+      ],
+      "entry_zone": [
+        2.81,
+        4.21
+      ],
+      "horizon_days": 30,
+      "invalidation": null,
+      "lean": 0.242,
+      "likely30": [
+        2.9696,
+        3.7954
+      ],
+      "n_windows_matched": 1012,
+      "n_windows_total": 2213,
+      "resolves_at_utc": "2027-01-03T05:01:03+00:00",
+      "stance": "NEUTRAL",
+      "targets": [],
+      "wide80": [
+        2.3289,
+        6.0279
+      ]
+    },
+    "7d": {
+      "central": 3.3234,
+      "conditional": true,
+      "core50": [
+        3.0695,
+        3.6634
+      ],
+      "entry_zone": [
+        3.23,
+        3.32
+      ],
+      "horizon_days": 7,
+      "invalidation": 3.07,
+      "lean": 0.356,
+      "likely30": [
+        3.1673,
+        3.4948
+      ],
+      "n_windows_matched": 1018,
+      "n_windows_total": 2236,
+      "resolves_at_utc": "2026-12-11T05:01:03+00:00",
+      "stance": "LONG",
+      "targets": [
+        3.52,
+        3.77
+      ],
+      "wide80": [
+        2.8334,
+        4.0381
+      ]
+    }
+  },
+  "indicators_at_lock": {
+    "adx": 21.9468,
+    "atr": 0.3157,
+    "bb_lower": 2.7595,
+    "bb_upper": 3.4599,
+    "ma20": 3.2302,
+    "ma200": 3.0333,
+    "ma50": 3.524,
+    "macd_hist": 0.0885,
+    "minus_di": 16.8082,
+    "obv_slope_10d": 55174254.2,
+    "pct_b": 0.7988,
+    "plus_di": 19.0721,
+    "rsi": 50.0794,
+    "sigma_daily": 0.0509,
+    "stoch_rsi": 75.8979,
+    "trend": "weak/range",
+    "vwap20": 3.1096
+  },
+  "issuer": "NeuPortal (neuportal.ai)",
+  "kind": "crypto-price-forecast",
+  "method": "empirical h-day return quantiles (core 50% / wide 80%), ADX-gated momentum tilt capped at 0.35 of core half-width",
+  "reference": "Binance spot, daily close series (public API)",
+  "scoring": "Outcome compared to core50 / wide80 containment and absolute error of the median, published in public including misses.",
+  "spot_at_lock": 3.319,
+  "symbol": "NEARUSDT"
+}
